@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>fr</string>
+    <key>CFBundleLocalizations</key><array><string>fr</string></array>
+    <key>CFBundleExecutable</key><string>NotchOS</string>
+    <key>CFBundleIdentifier</key><string>com.eddy.NotchOS</string>
+    <key>CFBundleName</key><string>NotchOS</string>
+    <key>CFBundleDisplayName</key><string>NotchOS Mini</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>15.0</string>
+    <key>LSUIElement</key><true/>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>NotchOS reprend la lecture dans Spotify ou Musique quand vous revenez à cette app depuis l’encoche.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>NotchOS affiche dans l’encoche l’appareil Bluetooth qui vient de se connecter.</string>
+</dict>
+</plist>
